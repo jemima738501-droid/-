@@ -1,0 +1,7 @@
+{
+  "name": "Grand Luxury Christmas Tree",
+  "description": "A Trump-style luxury interactive 3D Christmas tree with gesture control. High-fidelity emerald and gold aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
